@@ -1,15 +1,17 @@
-### Hi, I'm Mohammad Adnan 👋
+# Hi, I'm Mohammad Adnan
 
-Full Stack Developer in Hyderabad, India, building with **Node.js, NestJS, React, Next.js, MongoDB and PostgreSQL**.
+Full Stack Developer in Hyderabad, India. I build web applications with **React, Next.js, Node.js, NestJS, TypeScript, MongoDB and PostgreSQL**.
 
-- 🔐 **Software Engineer at Perfai**, working across the web app, NestJS + MongoDB API, TypeScript scan engine and LLM service of an AI-native API security and testing platform (850+ merged PRs)
-- 🤖 Daily user of Claude Code, Cursor and GitHub Copilot
+At Perfai, I contribute across the web app, APIs and scan services for an AI-native API security and testing platform. My work includes security finding workflows, API security checks, reporting and organization access features.
 
-**Backend:** Node.js · NestJS · Express · REST · GraphQL · Redis · BullMQ · Auth0 · JWT
-**Frontend:** React · Next.js · Vue.js · TypeScript · Redux · Tailwind CSS
-**Data:** MongoDB · Mongoose · PostgreSQL · Prisma
-**AI:** LangChain · LangGraph · OpenAI API
+### Technologies
 
-Most of my work is in private company repositories; the repos here are learning projects from when I started.
+- **Frontend:** React, Next.js, Vue.js, TypeScript, Redux, Pinia, Tailwind CSS
+- **Backend:** Node.js, NestJS, Express, REST APIs, GraphQL, Redis, BullMQ, Auth0
+- **Data:** PostgreSQL, Prisma, MongoDB, Mongoose
+- **AI:** LangGraph, LangChain, OpenAI API
+- **Tools:** Git, Docker, Postman, Jest, Vitest, Claude Code, Cursor, GitHub Copilot
 
-📫 [LinkedIn](https://www.linkedin.com/in/mdadnanengg) · mdadnanmdyaseen@gmail.com
+Most of my professional work is in private repositories. The public repositories here include earlier learning projects.
+
+📫 [LinkedIn](https://www.linkedin.com/in/mdadnanengg) · [Email](mailto:mdadnanmdyaseen@gmail.com)
