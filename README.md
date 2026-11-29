@@ -1,16 +1,16 @@
 # Hi, I'm Mohammad Adnan
 
-Full Stack Developer in Hyderabad, India. I build web applications with **React, Next.js, Node.js, NestJS, TypeScript, MongoDB and PostgreSQL**.
+Full Stack Developer in Hyderabad, India. I build web applications with **React.js, Next.js, Node.js, NestJS, TypeScript, MongoDB and PostgreSQL**.
 
-At Perfai, I contribute across the web app, APIs and scan services for an AI-native API security and testing platform. My work includes security finding workflows, API security checks, reporting and organization access features.
+At Perfai, I build the backend scan engine, NestJS APIs and Vue front end of an AI-native API security platform. My work covers authorization and authentication security tests, sensitive-data detection, security-issue triage, billing and access control.
 
 ### Technologies
 
-- **Frontend:** React, Next.js, Vue.js, TypeScript, Redux, Pinia, Tailwind CSS
-- **Backend:** Node.js, NestJS, Express, REST APIs, GraphQL, Redis, BullMQ, Auth0
-- **Data:** PostgreSQL, Prisma, MongoDB, Mongoose
-- **AI:** LangGraph, LangChain, OpenAI API
-- **Tools:** Git, Docker, Postman, Jest, Vitest, Claude Code, Cursor, GitHub Copilot
+- **Frontend:** React.js, Next.js (App Router), Vue.js 3, TypeScript, Redux, Tailwind CSS
+- **Backend:** Node.js, NestJS, Express.js, REST APIs, OpenAPI, WebSockets
+- **Data:** MongoDB, Mongoose, PostgreSQL, Prisma
+- **Security:** Auth0, JWT, OAuth 2.0, RBAC, OWASP API Security Top 10
+- **Tools:** Git, Docker, GitHub Actions, Jest, Vitest, Postman, Claude Code, Cursor
 
 Most of my professional work is in private repositories. The public repositories here include earlier learning projects.
 
