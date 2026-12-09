@@ -12,6 +12,6 @@ At Perfai, I build the backend scan engine, NestJS APIs and Vue front end of an 
 - **Security:** Auth0, JWT, OAuth 2.0, RBAC, OWASP API Security Top 10
 - **Tools:** Git, Docker, GitHub Actions, Jest, Vitest, Postman, Claude Code, Cursor
 
-Most of my professional work is in private repositories. In public I share **[Keel](https://github.com/mdadnanengg/keel-skills)**, five skills that take a coding agent from a ticket to a merged pull request in Node.js and TypeScript projects, and some earlier learning projects.
+Most of my professional work is in private repositories.
 
 📫 [LinkedIn](https://www.linkedin.com/in/mdadnanengg) · [Email](mailto:mdadnanmdyaseen@gmail.com)
